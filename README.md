@@ -10,23 +10,23 @@ A vivência prestando suporte em sistemas ERP me mostrou como o controle de trib
 
 ## Objetivos e KPIs Analisados
 Os gestores apontaram como prioridade o acompanhamento de aspectos fundamentais da arrecadação[cite: 6]:
-**Evolução histórica:** Análise da arrecadação por ano/mês.
-**Visão Geográfica:** Comparativo de arrecadação por região e município.
-**Composição da Receita:** Divisão por tipos de receita (ICMS Normal, Estimativa Fixa etc.) e regime de pagamento (Simples Nacional, Lucro Presumido ou Lucro Real).
-**Visão Setorial:** Distribuição do imposto por setor econômico (turismo, indústria, comércio etc.) e produtos.
-**Rankings Estratégicos:** Identificação rápida dos maiores contribuintes e municípios.
-**Detalhamento Financeiro:** Visualização da quantidade de recolhimentos e composição dos valores totais recolhidos, incluindo impostos, multas, juros e acréscimos.
+ **Evolução histórica:** Análise da arrecadação por ano/mês.
+ **Visão Geográfica:** Comparativo de arrecadação por região e município.
+ **Composição da Receita:** Divisão por tipos de receita (ICMS Normal, Estimativa Fixa etc.) e regime de pagamento (Simples Nacional, Lucro Presumido ou Lucro Real).
+ **Visão Setorial:** Distribuição do imposto por setor econômico (turismo, indústria, comércio etc.) e produtos.
+ **Rankings Estratégicos:** Identificação rápida dos maiores contribuintes e municípios.
 
 ## Implementação Técnica
 A construção da solução passou pelas seguintes etapas:
 1. **Geração de Dados:** Como se trata de um projeto de portfólio, utilizei Python (Pandas) para simular uma base de dados realista com 65 registros, englobando todas as dimensões de negócio exigidas.
-2. **Visualização:** Desenvolvimento de um dashboard interativo no Power BI utilizando o conceito de *Dark Mode* para maior contraste e facilidade de leitura. (Nota: o projeto original previa Looker Studio, mas optei pelo Power BI pela sua robustez na modelagem de dados financeiros).
+2. **Visualização:** Desenvolvimento de um dashboard interativo no Power BI utilizando o conceito de *Dark Mode* para maior contraste e facilidade de leitura. 
 
 
 ## Demonstração
 <img width="936" height="521" alt="geral" src="https://github.com/user-attachments/assets/a315353f-7fd1-4ea0-aca2-e1a2c74e5359" />
 
-<img width="933" height="521" alt="view" src="https://github.com/user-attachments/assets/15b0e2f0-9630-4471-9f70-6383bd7317c6" />
+<img width="960" height="537" alt="image" src="https://github.com/user-attachments/assets/8db119cf-dd47-479e-9496-e48d0c31f55c" />
+
 
 
 
